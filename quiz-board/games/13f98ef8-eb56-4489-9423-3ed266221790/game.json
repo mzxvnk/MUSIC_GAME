@@ -3,7 +3,7 @@
   "id": "13f98ef8-eb56-4489-9423-3ed266221790",
   "title": "2학년 4반 음악퀴즈",
   "createdAt": "2026-12-23T12:45:35.775Z",
-  "updatedAt": "2026-12-23T16:32:01.449Z",
+  "updatedAt": "2026-12-23T16:37:20.091Z",
   "rows": [
     {
       "id": "30c50d11-e7e2-4b91-bdbd-29f2338ad24c",
@@ -142,6 +142,34 @@
       "size": 3641533,
       "mime": "audio/mpeg",
       "checksum": "caa04af1bce9773ff5475374592698086439f0510467c5744a290d9d8228221c"
+    },
+    "ebca284b-55c7-486a-82f8-3fafa3193bf9": {
+      "audioId": "ebca284b-55c7-486a-82f8-3fafa3193bf9",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/ebca284b-55c7-486a-82f8-3fafa3193bf9.mp3",
+      "size": 5226925,
+      "mime": "audio/mpeg",
+      "checksum": "47e7d3948a07b9c88f5dc6d4695e566a1a79ec5854d567c10882f4ef9dec88aa"
+    },
+    "10282f83-7b0e-4212-93c7-32e553d84610": {
+      "audioId": "10282f83-7b0e-4212-93c7-32e553d84610",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/10282f83-7b0e-4212-93c7-32e553d84610.mp3",
+      "size": 5245733,
+      "mime": "audio/mpeg",
+      "checksum": "fdae2f45b442a984371d76ff6781b01352c3cb8e13c992301680a1366143cec5"
+    },
+    "64c1929e-4487-4ae8-b98f-fe37b71d3078": {
+      "audioId": "64c1929e-4487-4ae8-b98f-fe37b71d3078",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/64c1929e-4487-4ae8-b98f-fe37b71d3078.mp3",
+      "size": 3001946,
+      "mime": "audio/mpeg",
+      "checksum": "3bddc21d59ac4d39e21e0559531ca1f18ee09bee713339b47dc4936b675adcb0"
+    },
+    "527f3df4-8713-470e-bb7f-6141a0e62afa": {
+      "audioId": "527f3df4-8713-470e-bb7f-6141a0e62afa",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/527f3df4-8713-470e-bb7f-6141a0e62afa.mp3",
+      "size": 3005661,
+      "mime": "audio/mpeg",
+      "checksum": "e6d297a2962d67fad4a5dc25cdee3d25e3219845cc71e3d3106cbd8f5b6310b0"
     }
   },
   "settings": {
@@ -162,6 +190,10 @@
     "71578921-2a6f-44ee-a832-6ec171e12df9:29d576e3-2979-4a80-a063-1eb736f8bb89": "762fff36-33c0-4087-a2c6-2b2a74949624",
     "71578921-2a6f-44ee-a832-6ec171e12df9:d0f0fc06-c488-4f2d-995b-43af70a5dd4a": "b02942bf-0e5c-410d-89b1-fca89f03a7c9",
     "713f629a-98dc-43e7-9cfa-1e1783b15995:03aa685c-57d8-4754-bd66-be288ed8203e": "c7d6e40f-1824-4145-b734-f04d35c5742f",
-    "713f629a-98dc-43e7-9cfa-1e1783b15995:ec63a31f-7912-4816-b026-7ed5ca834909": "db30d65d-f6ee-4d8c-973d-bb743fea6385"
+    "713f629a-98dc-43e7-9cfa-1e1783b15995:ec63a31f-7912-4816-b026-7ed5ca834909": "db30d65d-f6ee-4d8c-973d-bb743fea6385",
+    "713f629a-98dc-43e7-9cfa-1e1783b15995:29d576e3-2979-4a80-a063-1eb736f8bb89": "915916f1-26d9-4f4c-8ffd-cffa45fc9d56",
+    "713f629a-98dc-43e7-9cfa-1e1783b15995:d0f0fc06-c488-4f2d-995b-43af70a5dd4a": "3b58d14f-bf03-4245-b6ba-fd55f13a6e25",
+    "cd2f8e6b-baba-48f9-8375-3763aaf5cbb5:03aa685c-57d8-4754-bd66-be288ed8203e": "35570cda-bfad-465c-ae2b-feb022f2bf97",
+    "cd2f8e6b-baba-48f9-8375-3763aaf5cbb5:ec63a31f-7912-4816-b026-7ed5ca834909": "2a501606-c5cc-4b95-913d-86376d59eb98"
   }
 }
