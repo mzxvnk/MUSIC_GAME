@@ -1,36 +1,32 @@
 {
   "schemaVersion": 1,
   "id": "13f98ef8-eb56-4489-9423-3ed266221790",
-  "title": "퀴즈 게임 1",
+  "title": "2학년 4반 음악퀴즈",
   "createdAt": "2026-12-23T12:45:35.775Z",
-  "updatedAt": "2026-12-23T12:45:35.785Z",
+  "updatedAt": "2026-12-23T13:33:28.321Z",
   "rows": [
     {
       "id": "30c50d11-e7e2-4b91-bdbd-29f2338ad24c",
-      "name": "카테고리 1"
+      "name": "크리스마스"
     },
     {
       "id": "ab65b050-c67a-44bd-92d8-3db35105e6f8",
-      "name": "카테고리 2"
+      "name": "OST"
     },
     {
       "id": "71578921-2a6f-44ee-a832-6ec171e12df9",
-      "name": "카테고리 3"
+      "name": "발라드"
     },
     {
       "id": "713f629a-98dc-43e7-9cfa-1e1783b15995",
-      "name": "카테고리 4"
+      "name": "90-00년대"
     },
     {
       "id": "cd2f8e6b-baba-48f9-8375-3763aaf5cbb5",
-      "name": "카테고리 5"
+      "name": "K-POP"
     }
   ],
   "cols": [
-    {
-      "id": "039e0236-009d-44ba-816e-a9ae5c3a6769",
-      "points": 10
-    },
     {
       "id": "03aa685c-57d8-4754-bd66-be288ed8203e",
       "points": 20
@@ -48,10 +44,36 @@
       "points": 50
     }
   ],
-  "audioFiles": {},
+  "audioFiles": {
+    "1336e099-33f3-4f3b-b467-9085a696043a": {
+      "audioId": "1336e099-33f3-4f3b-b467-9085a696043a",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/1336e099-33f3-4f3b-b467-9085a696043a.mp3",
+      "size": 3498669,
+      "mime": "audio/mpeg",
+      "checksum": "d5f2a38274a452ef8e33f2aa67ba69db3e2ace527c911e3620b35f91433a668c"
+    },
+    "835bb90f-72ec-4e26-ac70-9d22bdd59259": {
+      "audioId": "835bb90f-72ec-4e26-ac70-9d22bdd59259",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/835bb90f-72ec-4e26-ac70-9d22bdd59259.mp3",
+      "size": 4237029,
+      "mime": "audio/mpeg",
+      "checksum": "4bf053edf3d68e06b3b0f513433213a84d7f406472f1a53b8c83cfdff729aac7"
+    },
+    "641971ce-65c4-49d5-b61a-dda636b2be51": {
+      "audioId": "641971ce-65c4-49d5-b61a-dda636b2be51",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/641971ce-65c4-49d5-b61a-dda636b2be51.mp3",
+      "size": 3745869,
+      "mime": "audio/mpeg",
+      "checksum": "e555eca682eb16217e7c64e8273e95a79b3f65870d6228d7c5fb052a60c5d13d"
+    }
+  },
   "settings": {
-    "waitSeconds": 5,
+    "waitSeconds": 4,
     "maxAudioMb": 20
   },
-  "cells": {}
+  "cells": {
+    "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:03aa685c-57d8-4754-bd66-be288ed8203e": "b9e79d0d-eaeb-405c-bcab-cf8080efc0b7",
+    "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:ec63a31f-7912-4816-b026-7ed5ca834909": "3647b5ff-4c84-4643-a4a0-b03011ebbb81",
+    "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:29d576e3-2979-4a80-a063-1eb736f8bb89": "93aa1391-dc3b-4e82-a80c-6c7e24e957f5"
+  }
 }
