@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:11:58.424Z",
+  "updatedAt": "2026-12-23T08:15:15.917Z",
   "games": [
     {
-      "id": "f8c0d152-1bb4-4c33-814f-192ddcf4146a",
-      "title": "커밋 확인 게임",
+      "id": "aad91d1b-377f-4afb-a2b7-b34030ef9cd5",
+      "title": "커밋 확인 게임 2",
       "rows": 5,
       "cols": 5,
       "categories": [
@@ -14,7 +14,7 @@
         "카테고리 4",
         "카테고리 5"
       ],
-      "updatedAt": "2026-12-23T08:11:58.424Z"
+      "updatedAt": "2026-12-23T08:15:15.917Z"
     }
   ]
 }
