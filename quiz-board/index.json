@@ -1,5 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:59:31.926Z",
-  "games": []
+  "updatedAt": "2026-12-23T09:00:11.750Z",
+  "games": [
+    {
+      "id": "f1daf8d4-ef43-486a-bfec-a80802c2fc4d",
+      "title": "퀴즈 게임 1",
+      "rows": 5,
+      "cols": 5,
+      "categories": [
+        "카테고리 1",
+        "카테고리 2",
+        "카테고리 3",
+        "카테고리 4",
+        "카테고리 5"
+      ],
+      "updatedAt": "2026-12-23T09:00:11.750Z"
+    }
+  ]
 }
