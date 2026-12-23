@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "sessionId": "549da23e-1f7f-4e04-952c-0cb86ff1a4d8",
+  "gameId": "f8c0d152-1bb4-4c33-814f-192ddcf4146a",
+  "updatedAt": "2026-12-23T08:12:07.944Z",
+  "events": [
+    {
+      "id": "754d539d-25db-4c39-bd82-90aa391b4a50",
+      "sessionId": "549da23e-1f7f-4e04-952c-0cb86ff1a4d8",
+      "teamId": "1b8d9a56-ba0e-47ae-a49e-df947c41464a",
+      "teamName": "1팀",
+      "cellKey": "c5d892e7-3d6e-4bea-a4e3-78629650b46c:16a39db3-101a-48fc-b9c1-04d500846fd4",
+      "questionId": "738f7dd7-6f34-430f-9366-4b3c8b7902d9",
+      "delta": 10,
+      "before": 0,
+      "after": 10,
+      "at": "2026-12-23T08:12:07.495Z",
+      "kind": "correct"
+    }
+  ]
+}
