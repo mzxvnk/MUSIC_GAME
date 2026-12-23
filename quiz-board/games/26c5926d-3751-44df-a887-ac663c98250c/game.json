@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "26c5926d-3751-44df-a887-ac663c98250c",
+  "title": "퀴즈 게임 1",
+  "createdAt": "2026-12-23T08:18:41.282Z",
+  "updatedAt": "2026-12-23T08:18:41.294Z",
+  "rows": [
+    {
+      "id": "84c45662-b75f-4f05-ad4e-b3b56a125017",
+      "name": "카테고리 1"
+    },
+    {
+      "id": "427ebe99-9da1-4bb3-9da9-a611d13f1047",
+      "name": "카테고리 2"
+    },
+    {
+      "id": "82016db7-33e3-4d15-af0c-a32acea23d22",
+      "name": "카테고리 3"
+    },
+    {
+      "id": "1cee57c4-700d-46c1-ac29-f0c51f1dd7ee",
+      "name": "카테고리 4"
+    },
+    {
+      "id": "c4eeb1cd-1b4e-46d9-a3c9-55ec0bd97cfe",
+      "name": "카테고리 5"
+    }
+  ],
+  "cols": [
+    {
+      "id": "beef2f4f-169c-4619-a396-59a787f9585b",
+      "points": 10
+    },
+    {
+      "id": "2fd51fa8-c004-43cd-b58e-5d2a3385b5fa",
+      "points": 20
+    },
+    {
+      "id": "c8cf6f12-4fb5-409e-9237-f0c08a560e38",
+      "points": 30
+    },
+    {
+      "id": "6f45366a-8472-4ee3-ba0b-262632bb7a97",
+      "points": 40
+    },
+    {
+      "id": "bdcb5a81-10e9-4b24-93cb-c4625be3b34a",
+      "points": 50
+    }
+  ],
+  "audioFiles": {},
+  "settings": {
+    "waitSeconds": 5,
+    "maxAudioMb": 20
+  },
+  "cells": {}
+}
