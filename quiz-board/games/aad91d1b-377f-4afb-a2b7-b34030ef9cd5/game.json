@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "aad91d1b-377f-4afb-a2b7-b34030ef9cd5",
-  "title": "퀴즈 게임 1",
+  "title": "커밋 확인 게임 2",
   "createdAt": "2026-12-23T08:15:15.009Z",
-  "updatedAt": "2026-12-23T08:15:15.015Z",
+  "updatedAt": "2026-12-23T08:15:15.917Z",
   "rows": [
     {
       "id": "1a708ce6-c75a-495e-a81e-0c8cb87967d6",
@@ -53,5 +53,7 @@
     "waitSeconds": 5,
     "maxAudioMb": 20
   },
-  "cells": {}
+  "cells": {
+    "1a708ce6-c75a-495e-a81e-0c8cb87967d6:58f60ba5-a453-4685-88aa-3376c6f3ea76": "56451e36-4e62-4601-ab0c-583642935815"
+  }
 }
