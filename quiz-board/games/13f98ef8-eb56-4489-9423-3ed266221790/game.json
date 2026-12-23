@@ -3,7 +3,7 @@
   "id": "13f98ef8-eb56-4489-9423-3ed266221790",
   "title": "2학년 4반 음악퀴즈",
   "createdAt": "2026-12-23T12:45:35.775Z",
-  "updatedAt": "2026-12-23T13:33:28.321Z",
+  "updatedAt": "2026-12-23T13:39:34.845Z",
   "rows": [
     {
       "id": "30c50d11-e7e2-4b91-bdbd-29f2338ad24c",
@@ -65,6 +65,20 @@
       "size": 3745869,
       "mime": "audio/mpeg",
       "checksum": "e555eca682eb16217e7c64e8273e95a79b3f65870d6228d7c5fb052a60c5d13d"
+    },
+    "0c1704a0-7e8b-4775-a9d9-ae08f36a8128": {
+      "audioId": "0c1704a0-7e8b-4775-a9d9-ae08f36a8128",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/0c1704a0-7e8b-4775-a9d9-ae08f36a8128.mp3",
+      "size": 3326709,
+      "mime": "audio/mpeg",
+      "checksum": "d333e31fe2c107dfef9e9a45a7627ff8966a3381d97d8382ec01bb2371a8e4e4"
+    },
+    "4205dde1-668d-41e3-9e08-c94882f05acd": {
+      "audioId": "4205dde1-668d-41e3-9e08-c94882f05acd",
+      "path": "quiz-board/games/13f98ef8-eb56-4489-9423-3ed266221790/assets/audio/4205dde1-668d-41e3-9e08-c94882f05acd.mp3",
+      "size": 4046613,
+      "mime": "audio/mpeg",
+      "checksum": "3766be37cb372a02a3e8b7fe944a27737104b112b3a8033340da91c71e71c435"
     }
   },
   "settings": {
@@ -74,6 +88,8 @@
   "cells": {
     "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:03aa685c-57d8-4754-bd66-be288ed8203e": "b9e79d0d-eaeb-405c-bcab-cf8080efc0b7",
     "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:ec63a31f-7912-4816-b026-7ed5ca834909": "3647b5ff-4c84-4643-a4a0-b03011ebbb81",
-    "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:29d576e3-2979-4a80-a063-1eb736f8bb89": "93aa1391-dc3b-4e82-a80c-6c7e24e957f5"
+    "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:29d576e3-2979-4a80-a063-1eb736f8bb89": "93aa1391-dc3b-4e82-a80c-6c7e24e957f5",
+    "30c50d11-e7e2-4b91-bdbd-29f2338ad24c:d0f0fc06-c488-4f2d-995b-43af70a5dd4a": "97ea7204-2216-44ce-82d5-d13a284764d2",
+    "ab65b050-c67a-44bd-92d8-3db35105e6f8:03aa685c-57d8-4754-bd66-be288ed8203e": "661f6a93-b158-404a-9a87-e3e33cdc9543"
   }
 }
