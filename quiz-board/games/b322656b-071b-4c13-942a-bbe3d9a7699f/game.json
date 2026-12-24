@@ -1,51 +1,23 @@
 {
   "schemaVersion": 1,
   "id": "b322656b-071b-4c13-942a-bbe3d9a7699f",
-  "title": "퀴즈 게임 3",
+  "title": "test game",
   "createdAt": "2026-12-24T09:58:15.818Z",
-  "updatedAt": "2026-12-24T09:58:15.821Z",
+  "updatedAt": "2026-12-24T10:04:24.655Z",
   "rows": [
     {
       "id": "b42e6aa6-0315-49ce-b779-974315a3c332",
-      "name": "카테고리 1"
-    },
-    {
-      "id": "0e7754e6-dec9-411b-8e5f-5924400c983f",
-      "name": "카테고리 2"
-    },
-    {
-      "id": "144245d1-6817-41f0-96e6-e3b033708312",
-      "name": "카테고리 3"
-    },
-    {
-      "id": "e1c4a9fc-7947-4288-a452-46be271ac9c9",
-      "name": "카테고리 4"
-    },
-    {
-      "id": "149c2f8f-2d48-4948-b2e4-162126bca716",
-      "name": "카테고리 5"
+      "name": "test"
     }
   ],
   "cols": [
     {
-      "id": "91d4661c-217d-4b4f-9053-b98a5ee8f71d",
+      "id": "fb51fc65-89bb-4daa-a206-e3d28bd10196",
       "points": 10
     },
     {
-      "id": "ed6029b7-f92d-4086-9022-b647e9ddc536",
+      "id": "9d53702e-faee-4849-b587-ae6c0d233e98",
       "points": 20
-    },
-    {
-      "id": "ba9028c8-6a32-4735-879c-41753da6485a",
-      "points": 30
-    },
-    {
-      "id": "e3bdc13a-cd63-4715-9cbd-61261f6327a7",
-      "points": 40
-    },
-    {
-      "id": "fb51fc65-89bb-4daa-a206-e3d28bd10196",
-      "points": 50
     }
   ],
   "audioFiles": {},
@@ -53,5 +25,8 @@
     "waitSeconds": 5,
     "maxAudioMb": 20
   },
-  "cells": {}
+  "cells": {
+    "b42e6aa6-0315-49ce-b779-974315a3c332:fb51fc65-89bb-4daa-a206-e3d28bd10196": "a05019c9-b652-4cef-83b0-37b759ffbd12",
+    "b42e6aa6-0315-49ce-b779-974315a3c332:9d53702e-faee-4849-b587-ae6c0d233e98": "47b32647-4747-4a6f-a0b7-b7c25069c80a"
+  }
 }
