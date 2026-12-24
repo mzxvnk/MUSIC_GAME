@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "67a8e297-de12-441f-9a69-58667313e81b",
+  "gameId": "b322656b-071b-4c13-942a-bbe3d9a7699f",
+  "gameTitle": "test game",
+  "teams": [
+    {
+      "id": "516c65d6-8bc3-4f9b-afd9-c1c21769c400",
+      "name": "1팀",
+      "color": "#ff7a00",
+      "score": 0
+    },
+    {
+      "id": "ca3e2969-70f9-49ea-b5ed-1cd8bc2a86f8",
+      "name": "2팀",
+      "color": "#3b82f6",
+      "score": 0
+    },
+    {
+      "id": "28005dc2-6c84-43d3-b805-bbe8c63d291c",
+      "name": "3팀",
+      "color": "#22c55e",
+      "score": 0
+    }
+  ],
+  "states": {},
+  "currentCell": null,
+  "status": "ended",
+  "turnTeamId": "516c65d6-8bc3-4f9b-afd9-c1c21769c400",
+  "showFinal": true,
+  "scoreEvents": [],
+  "audioCommand": null,
+  "seq": 3,
+  "createdAt": "2026-12-24T09:58:15.857Z",
+  "updatedAt": "2026-12-24T10:40:16.779Z"
+}
