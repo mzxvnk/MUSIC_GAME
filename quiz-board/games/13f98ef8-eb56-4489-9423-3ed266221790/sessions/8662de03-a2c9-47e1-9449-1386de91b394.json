@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "8662de03-a2c9-47e1-9449-1386de91b394",
+  "gameId": "13f98ef8-eb56-4489-9423-3ed266221790",
+  "gameTitle": "2학년 4반 음악퀴즈",
+  "teams": [
+    {
+      "id": "4ecb150e-bbd1-4722-84ea-6ddceb459044",
+      "name": "1팀",
+      "color": "#ff7a00",
+      "score": 0
+    },
+    {
+      "id": "91def8cc-b67f-4035-bf66-751b154f84ae",
+      "name": "2팀",
+      "color": "#3b82f6",
+      "score": 0
+    },
+    {
+      "id": "6a532ee0-4a4f-4e41-af81-e0fc364963d2",
+      "name": "3팀",
+      "color": "#22c55e",
+      "score": 0
+    },
+    {
+      "id": "66969f77-3f8d-476a-a171-e98156d62939",
+      "name": "4팀",
+      "color": "#eab308",
+      "score": 0
+    },
+    {
+      "id": "dfad120c-09bf-4f19-bb26-d11dec80edc0",
+      "name": "5팀",
+      "color": "#ec4899",
+      "score": 0
+    }
+  ],
+  "states": {},
+  "currentCell": null,
+  "status": "ready",
+  "turnTeamId": "4ecb150e-bbd1-4722-84ea-6ddceb459044",
+  "showFinal": false,
+  "scoreEvents": [],
+  "audioCommand": null,
+  "seq": 2,
+  "createdAt": "2026-12-24T03:03:50.743Z",
+  "updatedAt": "2026-12-24T04:43:58.739Z"
+}
