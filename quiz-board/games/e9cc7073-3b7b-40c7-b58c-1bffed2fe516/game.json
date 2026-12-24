@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": "e9cc7073-3b7b-40c7-b58c-1bffed2fe516",
+  "title": "2학년 4반 음악퀴즈 (복사본)",
+  "createdAt": "2026-12-24T00:34:51.767Z",
+  "updatedAt": "2026-12-24T00:34:51.775Z",
+  "rows": [
+    {
+      "id": "f2308259-4cc3-404a-8964-d0e5ea5af8bc",
+      "name": "크리스마스"
+    },
+    {
+      "id": "2677bc2b-1eef-420b-b3b3-09157cdba900",
+      "name": "OST"
+    },
+    {
+      "id": "e848747a-782c-4d2c-b7ac-8f0e427d49a5",
+      "name": "발라드"
+    },
+    {
+      "id": "a0eaed32-1c47-48fe-b6ef-427e1be2126a",
+      "name": "90-00년대"
+    },
+    {
+      "id": "7f65d9bb-40a2-477f-aefe-faf2982b95ae",
+      "name": "K-POP"
+    }
+  ],
+  "cols": [
+    {
+      "id": "c0039de8-e72c-479a-b132-558c68b28e00",
+      "points": 20
+    },
+    {
+      "id": "c1441df6-0908-4c4f-aa15-82c0873135e9",
+      "points": 30
+    },
+    {
+      "id": "f486fba3-b0af-4a33-83e8-5f7109b0bea0",
+      "points": 40
+    },
+    {
+      "id": "9b541177-f072-4a50-9807-7e5631262b54",
+      "points": 50
+    }
+  ],
+  "audioFiles": {
+    "91ccdd00-eb75-4567-96b6-f4dae07f9637": {
+      "audioId": "91ccdd00-eb75-4567-96b6-f4dae07f9637",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/91ccdd00-eb75-4567-96b6-f4dae07f9637.mp3",
+      "size": 3498669,
+      "mime": "audio/mpeg",
+      "checksum": "d5f2a38274a452ef8e33f2aa67ba69db3e2ace527c911e3620b35f91433a668c"
+    },
+    "2eb2bb8f-d620-47c4-be21-f5d0156f178b": {
+      "audioId": "2eb2bb8f-d620-47c4-be21-f5d0156f178b",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/2eb2bb8f-d620-47c4-be21-f5d0156f178b.mp3",
+      "size": 4237029,
+      "mime": "audio/mpeg",
+      "checksum": "4bf053edf3d68e06b3b0f513433213a84d7f406472f1a53b8c83cfdff729aac7"
+    },
+    "f93e5b62-3cfc-435a-9052-47684410f9f9": {
+      "audioId": "f93e5b62-3cfc-435a-9052-47684410f9f9",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/f93e5b62-3cfc-435a-9052-47684410f9f9.mp3",
+      "size": 3745869,
+      "mime": "audio/mpeg",
+      "checksum": "e555eca682eb16217e7c64e8273e95a79b3f65870d6228d7c5fb052a60c5d13d"
+    },
+    "9604ebf1-2583-419a-813a-ed7e6e01f3b2": {
+      "audioId": "9604ebf1-2583-419a-813a-ed7e6e01f3b2",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/9604ebf1-2583-419a-813a-ed7e6e01f3b2.mp3",
+      "size": 3326709,
+      "mime": "audio/mpeg",
+      "checksum": "d333e31fe2c107dfef9e9a45a7627ff8966a3381d97d8382ec01bb2371a8e4e4"
+    },
+    "61984b8f-05f5-4f66-a0be-62e224ed2153": {
+      "audioId": "61984b8f-05f5-4f66-a0be-62e224ed2153",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/61984b8f-05f5-4f66-a0be-62e224ed2153.mp3",
+      "size": 4046613,
+      "mime": "audio/mpeg",
+      "checksum": "3766be37cb372a02a3e8b7fe944a27737104b112b3a8033340da91c71e71c435"
+    },
+    "5afd7704-c0fa-4127-a432-4bb76d905b64": {
+      "audioId": "5afd7704-c0fa-4127-a432-4bb76d905b64",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/5afd7704-c0fa-4127-a432-4bb76d905b64.mp3",
+      "size": 3476757,
+      "mime": "audio/mpeg",
+      "checksum": "973d869fc58d8b57283556bc112c249ea2e780ac32e615ff2eb4ff5cc31785a2"
+    },
+    "c6ce7ce7-8b36-44fc-bd31-dbdc2a38a6aa": {
+      "audioId": "c6ce7ce7-8b36-44fc-bd31-dbdc2a38a6aa",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/c6ce7ce7-8b36-44fc-bd31-dbdc2a38a6aa.mp3",
+      "size": 4469205,
+      "mime": "audio/mpeg",
+      "checksum": "d6e3e666ca5d6ec95a6b0b8773133aff811e455e2dc24c37e58a4c2e52c0b7a7"
+    },
+    "b89ee4c6-039f-45a3-9466-efcc8fb717d2": {
+      "audioId": "b89ee4c6-039f-45a3-9466-efcc8fb717d2",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/b89ee4c6-039f-45a3-9466-efcc8fb717d2.mp3",
+      "size": 3255981,
+      "mime": "audio/mpeg",
+      "checksum": "2efb675e941f57ce63ea4840e299ca1a1255e2e358eecba75cdd33928a04da01"
+    },
+    "5d049781-bf04-48e4-ab65-82be01d88455": {
+      "audioId": "5d049781-bf04-48e4-ab65-82be01d88455",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/5d049781-bf04-48e4-ab65-82be01d88455.mp3",
+      "size": 5856280,
+      "mime": "audio/mpeg",
+      "checksum": "883049aa103b30afbb82ba868c3d9d55897a6b5620351acad5a3681555748652"
+    },
+    "eea642a0-b9e7-441b-bbde-e4663f45dc09": {
+      "audioId": "eea642a0-b9e7-441b-bbde-e4663f45dc09",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/eea642a0-b9e7-441b-bbde-e4663f45dc09.mp3",
+      "size": 5375418,
+      "mime": "audio/mpeg",
+      "checksum": "d251114d1b0602e66d46130c46218d91436440054256a10f3756fbf011b6b4f6"
+    },
+    "a2ee77cc-085b-4d33-add5-60a879fab2d2": {
+      "audioId": "a2ee77cc-085b-4d33-add5-60a879fab2d2",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/a2ee77cc-085b-4d33-add5-60a879fab2d2.mp3",
+      "size": 3402025,
+      "mime": "audio/mpeg",
+      "checksum": "d877fa0a38764175ed644478018ea7b399bb251c3df7d14146a0efe0558aed8e"
+    },
+    "53a21cf3-dee9-49c5-b5df-3023e05f6ffd": {
+      "audioId": "53a21cf3-dee9-49c5-b5df-3023e05f6ffd",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/53a21cf3-dee9-49c5-b5df-3023e05f6ffd.mp3",
+      "size": 4347609,
+      "mime": "audio/mpeg",
+      "checksum": "097268ec27b1cfaf9ac520af490eab11d32346339bd9c169f59d2bdb0a57c816"
+    },
+    "161cad41-77df-4b71-8392-dad74ce193ad": {
+      "audioId": "161cad41-77df-4b71-8392-dad74ce193ad",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/161cad41-77df-4b71-8392-dad74ce193ad.mp3",
+      "size": 3641533,
+      "mime": "audio/mpeg",
+      "checksum": "caa04af1bce9773ff5475374592698086439f0510467c5744a290d9d8228221c"
+    },
+    "ee530d5d-4f9b-4911-a3d4-878a4c674f0d": {
+      "audioId": "ee530d5d-4f9b-4911-a3d4-878a4c674f0d",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/ee530d5d-4f9b-4911-a3d4-878a4c674f0d.mp3",
+      "size": 3641533,
+      "mime": "audio/mpeg",
+      "checksum": "caa04af1bce9773ff5475374592698086439f0510467c5744a290d9d8228221c"
+    },
+    "e0141675-044b-4be8-abdc-5be92c3b04ab": {
+      "audioId": "e0141675-044b-4be8-abdc-5be92c3b04ab",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/e0141675-044b-4be8-abdc-5be92c3b04ab.mp3",
+      "size": 5226925,
+      "mime": "audio/mpeg",
+      "checksum": "47e7d3948a07b9c88f5dc6d4695e566a1a79ec5854d567c10882f4ef9dec88aa"
+    },
+    "e72c8344-62f1-4757-a731-fc762b9ce64b": {
+      "audioId": "e72c8344-62f1-4757-a731-fc762b9ce64b",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/e72c8344-62f1-4757-a731-fc762b9ce64b.mp3",
+      "size": 5245733,
+      "mime": "audio/mpeg",
+      "checksum": "fdae2f45b442a984371d76ff6781b01352c3cb8e13c992301680a1366143cec5"
+    },
+    "b5935982-3c48-4213-a316-70b9e75ef1ea": {
+      "audioId": "b5935982-3c48-4213-a316-70b9e75ef1ea",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/b5935982-3c48-4213-a316-70b9e75ef1ea.mp3",
+      "size": 3001946,
+      "mime": "audio/mpeg",
+      "checksum": "3bddc21d59ac4d39e21e0559531ca1f18ee09bee713339b47dc4936b675adcb0"
+    },
+    "1864751a-425a-4363-9998-b97713475cdf": {
+      "audioId": "1864751a-425a-4363-9998-b97713475cdf",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/1864751a-425a-4363-9998-b97713475cdf.mp3",
+      "size": 3005661,
+      "mime": "audio/mpeg",
+      "checksum": "e6d297a2962d67fad4a5dc25cdee3d25e3219845cc71e3d3106cbd8f5b6310b0"
+    },
+    "b6711628-509d-4cff-94da-18d5b31c7ac6": {
+      "audioId": "b6711628-509d-4cff-94da-18d5b31c7ac6",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/b6711628-509d-4cff-94da-18d5b31c7ac6.mp3",
+      "size": 2998313,
+      "mime": "audio/mpeg",
+      "checksum": "26bb77656bb2ebc31671bcb03ba54f881de2eaafe741b872d4c8b15fb24b944f"
+    },
+    "d6035a59-6676-444a-92b9-17fb54b39c63": {
+      "audioId": "d6035a59-6676-444a-92b9-17fb54b39c63",
+      "path": "quiz-board/games/e9cc7073-3b7b-40c7-b58c-1bffed2fe516/assets/audio/d6035a59-6676-444a-92b9-17fb54b39c63.mp3",
+      "size": 4060269,
+      "mime": "audio/mpeg",
+      "checksum": "0551c42d9fb9a9bd3dee91751162bc67df19c37313b5a653d7a2f361bd77a13f"
+    }
+  },
+  "settings": {
+    "waitSeconds": 4,
+    "maxAudioMb": 20
+  },
+  "cells": {
+    "7f65d9bb-40a2-477f-aefe-faf2982b95ae:f486fba3-b0af-4a33-83e8-5f7109b0bea0": "b7c8b303-1b38-4d24-a3b0-15c68ac40aa9",
+    "7f65d9bb-40a2-477f-aefe-faf2982b95ae:c1441df6-0908-4c4f-aa15-82c0873135e9": "57d9c925-d6b9-4bc6-a282-11437b4db6c1",
+    "7f65d9bb-40a2-477f-aefe-faf2982b95ae:c0039de8-e72c-479a-b132-558c68b28e00": "388640a7-d12f-4db2-806a-c377f75c7507",
+    "f2308259-4cc3-404a-8964-d0e5ea5af8bc:c1441df6-0908-4c4f-aa15-82c0873135e9": "6edb5c20-8bc5-4dcf-b07e-13692f1b561f",
+    "a0eaed32-1c47-48fe-b6ef-427e1be2126a:9b541177-f072-4a50-9807-7e5631262b54": "45df9430-ee0f-4a06-a617-49e3f1443673",
+    "7f65d9bb-40a2-477f-aefe-faf2982b95ae:9b541177-f072-4a50-9807-7e5631262b54": "44390cc0-6e4a-4767-814d-2e621e4b793c",
+    "2677bc2b-1eef-420b-b3b3-09157cdba900:f486fba3-b0af-4a33-83e8-5f7109b0bea0": "3cc4b0a8-d03e-463d-b0d2-a4b88b88751f",
+    "2677bc2b-1eef-420b-b3b3-09157cdba900:c1441df6-0908-4c4f-aa15-82c0873135e9": "c2e425c5-44ce-4942-afd5-c2bf7d8206a3",
+    "2677bc2b-1eef-420b-b3b3-09157cdba900:c0039de8-e72c-479a-b132-558c68b28e00": "8245509e-20d0-44a0-8b96-b9588044ba14",
+    "e848747a-782c-4d2c-b7ac-8f0e427d49a5:f486fba3-b0af-4a33-83e8-5f7109b0bea0": "2dbb5e9a-0cbe-409b-9a4c-988e4900f3cf",
+    "e848747a-782c-4d2c-b7ac-8f0e427d49a5:c0039de8-e72c-479a-b132-558c68b28e00": "c06f5aaf-2320-4343-88d8-c13396ba0929",
+    "a0eaed32-1c47-48fe-b6ef-427e1be2126a:f486fba3-b0af-4a33-83e8-5f7109b0bea0": "6a5c82ee-761e-4a6e-ace2-4a99943f055a",
+    "f2308259-4cc3-404a-8964-d0e5ea5af8bc:f486fba3-b0af-4a33-83e8-5f7109b0bea0": "f5ef8248-1dd6-4729-ae50-c77cedcec080",
+    "f2308259-4cc3-404a-8964-d0e5ea5af8bc:9b541177-f072-4a50-9807-7e5631262b54": "ea0e54d1-df60-4c76-9617-bee598852919",
+    "e848747a-782c-4d2c-b7ac-8f0e427d49a5:9b541177-f072-4a50-9807-7e5631262b54": "52b5c971-7762-468b-8ad8-a1084fb276b5",
+    "2677bc2b-1eef-420b-b3b3-09157cdba900:9b541177-f072-4a50-9807-7e5631262b54": "9944e499-50a0-4949-a5c3-24eb4c0369ac",
+    "f2308259-4cc3-404a-8964-d0e5ea5af8bc:c0039de8-e72c-479a-b132-558c68b28e00": "85ba5d28-b2b1-4452-82dc-c91875098e8d",
+    "e848747a-782c-4d2c-b7ac-8f0e427d49a5:c1441df6-0908-4c4f-aa15-82c0873135e9": "93fc16d1-ed93-4594-896b-7bc80f366795",
+    "a0eaed32-1c47-48fe-b6ef-427e1be2126a:c0039de8-e72c-479a-b132-558c68b28e00": "3b735e45-f539-4b2f-bd86-7c64f93993ad",
+    "a0eaed32-1c47-48fe-b6ef-427e1be2126a:c1441df6-0908-4c4f-aa15-82c0873135e9": "4bc3bc3a-06ce-4622-b7cf-f8cb1e853974"
+  }
+}
