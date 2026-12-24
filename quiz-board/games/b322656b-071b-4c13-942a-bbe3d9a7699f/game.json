@@ -3,7 +3,7 @@
   "id": "b322656b-071b-4c13-942a-bbe3d9a7699f",
   "title": "test game",
   "createdAt": "2026-12-24T09:58:15.818Z",
-  "updatedAt": "2026-12-24T10:04:24.655Z",
+  "updatedAt": "2026-12-24T10:08:43.330Z",
   "rows": [
     {
       "id": "b42e6aa6-0315-49ce-b779-974315a3c332",
@@ -20,13 +20,28 @@
       "points": 20
     }
   ],
-  "audioFiles": {},
+  "audioFiles": {
+    "5b79aa9c-7fdf-4c29-97df-024018343093": {
+      "audioId": "5b79aa9c-7fdf-4c29-97df-024018343093",
+      "path": "quiz-board/games/b322656b-071b-4c13-942a-bbe3d9a7699f/assets/audio/5b79aa9c-7fdf-4c29-97df-024018343093.mp3",
+      "size": 7170652,
+      "mime": "audio/mpeg",
+      "checksum": "5eed219aa8c83bea583d51d7fef4128aedbfe825adb209394fa35ce869013dec"
+    },
+    "9caac8d2-6c7b-4e93-8af8-814da6444d75": {
+      "audioId": "9caac8d2-6c7b-4e93-8af8-814da6444d75",
+      "path": "quiz-board/games/b322656b-071b-4c13-942a-bbe3d9a7699f/assets/audio/9caac8d2-6c7b-4e93-8af8-814da6444d75.mp3",
+      "size": 5277956,
+      "mime": "audio/mpeg",
+      "checksum": "92fb5773fe6d003d3fdca916f971ff77bd471ede05eb6020efbd4ef4c1cc5301"
+    }
+  },
   "settings": {
     "waitSeconds": 5,
     "maxAudioMb": 20
   },
   "cells": {
-    "b42e6aa6-0315-49ce-b779-974315a3c332:fb51fc65-89bb-4daa-a206-e3d28bd10196": "a05019c9-b652-4cef-83b0-37b759ffbd12",
-    "b42e6aa6-0315-49ce-b779-974315a3c332:9d53702e-faee-4849-b587-ae6c0d233e98": "47b32647-4747-4a6f-a0b7-b7c25069c80a"
+    "b42e6aa6-0315-49ce-b779-974315a3c332:9d53702e-faee-4849-b587-ae6c0d233e98": "47b32647-4747-4a6f-a0b7-b7c25069c80a",
+    "b42e6aa6-0315-49ce-b779-974315a3c332:fb51fc65-89bb-4daa-a206-e3d28bd10196": "a05019c9-b652-4cef-83b0-37b759ffbd12"
   }
 }
