@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T10:04:24.655Z",
+  "updatedAt": "2026-12-24T10:08:43.330Z",
   "games": [
     {
       "id": "13f98ef8-eb56-4489-9423-3ed266221790",
@@ -24,7 +24,7 @@
       "categories": [
         "test"
       ],
-      "updatedAt": "2026-12-24T10:04:24.655Z"
+      "updatedAt": "2026-12-24T10:08:43.330Z"
     },
     {
       "id": "e9cc7073-3b7b-40c7-b58c-1bffed2fe516",
